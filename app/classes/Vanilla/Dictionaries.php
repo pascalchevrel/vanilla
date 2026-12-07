@@ -502,7 +502,7 @@ class Dictionaries
                 'source'   => 'https://github.com/selimsum/turkspell',
                 'license'  => 'MIT',
                 'version'  => '0.7.43',
-                'status'   => Status::Upgrade,
+                'status'   => Status::Updated2026,
                 'bug'      => 'https://bugzilla.mozilla.org/show_bug.cgi?id=2102245',
                 'note'     => 'Selim fork',
                 'checked'  => '2026-12',
